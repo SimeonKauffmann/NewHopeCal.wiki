@@ -1,6 +1,12 @@
 # PBI
 
 
+### Sprint 1 Mål
+
+Om två veckor ska vi har en fungerande kalendar med alla dagar för 2021. Som man kan ligger till events.  
+Klart med designen och färgtemat. 
+
+
 ### Ideér
 
 - Som användare önskar jag att varje morgon få en motiverande citat innan alla hemska mötes-notiser kommer fram
