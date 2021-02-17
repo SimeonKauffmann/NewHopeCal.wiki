@@ -18,7 +18,7 @@ Klart med designen och färgtemat.
 
 
 
-### sprint 2
+### PBI:er kvar
 - Som användare önskar jag att kunna dagboksförra
 - Som användare önskar jag att få hjälp med att balancera livet
 - Som användare önskar jag att påminnas att träna/hälsa
