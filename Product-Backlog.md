@@ -7,6 +7,18 @@ Om två veckor ska vi har en fungerande kalendar med alla dagar för 2021. Som m
 Klart med designen och färgtemat. 
 
 
+### Sprint 2 Mål
+
+Om två veckor ska vi har en fungerande kalendar till båda mobil och desktop. Ök välmående funktioner. 
+
+
+### Förbättringar jämfört med Sprint 1
+
+- Börjar skriva kommentarer i koden
+- Bryter när stora todos, tydligare
+- Ser till att alla vara PBI gjorts
+- Har en Product Backlog review på slutet av första veckan
+
 ### Ideér
 
 - Som användare önskar jag att varje morgon få en motiverande citat innan alla hemska mötes-notiser kommer fram
