@@ -37,3 +37,10 @@ Om två veckor ska vi har en fungerande kalendar till båda mobil och desktop. �
 - Som användare önskar jag kan dela kalendarn
 - Som användare önskar jag att appen kan automatiskt göra fler event
 - Som användare önskar jag ser tiden kvar till ett mål eller rolig händelse
+
+### Definition of Done
+-
+-
+-
+-
+-
