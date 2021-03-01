@@ -4,3 +4,5 @@
 - Att inte ha felmeddelanden i koden (console.log())
 - Att alla har samma kodstandard exempelvis eslint/prettier
 - Att funktionaliteten är responsiv
+- Sidan är publicerade
+
